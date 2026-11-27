@@ -480,8 +480,8 @@ function PromotionCard({ data }: { data: PromotionData }) {
             <tr><td>部署成長</td><td className="num">{data.deptGrowthPoint}pt</td></tr>
             <tr><td>個人KPI</td><td className="num">{data.personalKpiPoint}pt</td></tr>
             <tr><td>上長評価</td><td className="num">{data.supervisorPoint}pt</td></tr>
-            <tr><td>経営評価</td><td className="num">{data.mgmtPoint}pt</td></tr>
             <tr><td>育成</td><td className="num">{data.nurturingPoint}pt</td></tr>
+            <tr><td>経営評価</td><td className="num">{data.mgmtPoint}pt</td></tr>
             <tr><td style={{ fontWeight: 600 }}>VALUE スコア</td><td className="num">{data.valueScore || '—'}</td></tr>
           </tbody>
         </table>

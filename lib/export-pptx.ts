@@ -336,8 +336,8 @@ function addPromotionBonusSlide(pres: PptxGenJS, data: FormData) {
     { text: `部署成長: ${prm.deptGrowthPoint} pt\n`, options: { fontSize: 11, color: COLOR_TEXT } },
     { text: `個人KPI: ${prm.personalKpiPoint} pt\n`, options: { fontSize: 11, color: COLOR_TEXT } },
     { text: `上長評価: ${prm.supervisorPoint} pt\n`, options: { fontSize: 11, color: COLOR_TEXT } },
-    { text: `経営評価: ${prm.mgmtPoint} pt\n`, options: { fontSize: 11, color: COLOR_TEXT } },
-    { text: `育成: ${prm.nurturingPoint} pt`, options: { fontSize: 11, color: COLOR_TEXT } },
+    { text: `育成: ${prm.nurturingPoint} pt\n`, options: { fontSize: 11, color: COLOR_TEXT } },
+    { text: `経営評価: ${prm.mgmtPoint} pt`, options: { fontSize: 11, color: COLOR_TEXT } },
   ], {
     x: 0.5, y: 1.3, w: 6.0, h: 5.8,
     fontFace: FONT, valign: 'top', lineSpacingMultiple: 1.3,
