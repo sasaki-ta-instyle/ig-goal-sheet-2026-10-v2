@@ -189,8 +189,8 @@ export default function BonusForm({ data, onChange }: Props) {
           <Toggle
             value={data.mgmtEval}
             onChange={v => set('mgmtEval', v)}
-            label={`⑪ 経営評価${data.noSupervisor ? '（上司不在のため重み2倍）' : ''}`}
-            description="①〜⑩踏まえ、ボーナス支給が会社・組織・将来にとって妥当。⑥（直属上司評価）が存在しない場合、本項目は重み2倍として扱う"
+            label={`⑪ 経営評価（上長会）${data.noSupervisor ? '（上司不在のため重み2倍）' : ''}`}
+            description="①〜⑩踏まえ、ボーナス支給が会社・組織・将来にとって妥当か、上長会で議論して決める。⑥（直属上司評価）が存在しない場合、本項目は重み2倍として扱う"
           />
         </div>
       </div>
