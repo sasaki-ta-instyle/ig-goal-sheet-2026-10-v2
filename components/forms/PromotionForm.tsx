@@ -282,11 +282,11 @@ export default function PromotionForm({ data, onChange }: Props) {
           <PointSelector value={data.supervisorPoint} options={SUPERVISOR_OPTIONS} onChange={v => set('supervisorPoint', v)} />
         </div>
 
-        {/* ⑥ 経営評価（代表） */}
+        {/* ⑥ 経営評価（上長会） */}
         <div style={{ padding: '16px 20px', background: 'rgba(230,226,215,.30)', borderRadius: 'var(--r)' }}>
           <p style={{ fontSize: '.8125rem', fontWeight: 600, marginBottom: 8 }}>
-            ⑥ 経営評価（代表）
-            <span style={{ fontWeight: 400, color: 'var(--color-text-muted)', marginLeft: 8 }}>1〜5pt（代表面談の際に入力）</span>
+            ⑥ 経営評価（上長会）
+            <span style={{ fontWeight: 400, color: 'var(--color-text-muted)', marginLeft: 8 }}>1〜5pt（上長会で議論して決める）</span>
           </p>
           <p style={{ fontSize: '.75rem', color: 'var(--color-text-muted)', marginBottom: 12 }}>
             ハッピーエンドへの近づき・SMART達成・ユートピア行動
